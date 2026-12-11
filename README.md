@@ -23,20 +23,20 @@ ByteHire is a full-stack smart interview platform designed to help candidates pr
 ## Key Highlights
 
 - **Full-Stack Production Architecture:** Built with a decoupled React frontend and a Node.js/Express REST API backed by MongoDB, deployed on Render.
-- 
+  
 - **Role- & Stack-Specific AI Interviews:** Dynamically generates tailored technical and behavioral questions based on target role, experience level, and tech stack.
-- 
+  
 - **Automated Evaluation & Scoring:** Analyzes candidate responses in real time to deliver actionable feedback, model answers, and readiness scores.
-- 
+  
 - **Authentication & Session Persistence:** Secure JWT-based authentication with persistent interview history, score tracking, and past session review.
-- 
+  
 - **Responsive, Distraction-Free UI:** Clean interface built for seamless desktop and mobile mock interview workflows.
 
 ---
 
 ## Tech Stack
 
-| Layer | Technologies |
+Layer | Technologies 
 
 | **Frontend** | React, JavaScript (ES6+), HTML5, CSS3 / Tailwind CSS 
 
@@ -50,7 +50,7 @@ ByteHire is a full-stack smart interview platform designed to help candidates pr
 
 | **Deployment** | Render 
 
----
+
 
 ## Core Features
 
@@ -59,10 +59,10 @@ ByteHire is a full-stack smart interview platform designed to help candidates pr
   
 2. **Interactive Interview Experience**
    - Step-by-step question flow with clean state management and structured response submission.
-- 
+
 1. **AI Feedback & Readiness Report**
    - Evaluates technical accuracy, clarity, and completeness, highlighting key strengths and improvement areas after every session.
-- 
+
 1. **Candidate Dashboard & History**
    - Tracks completed mock interviews, average scores, and historical feedback to measure progress over time.
 
