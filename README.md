@@ -13,9 +13,9 @@ ByteHire is a full-stack smart interview platform designed to help candidates pr
 ## Recruiter & Reviewer Quick Access
 
 - **Live Application:** [https://bytehire-1.onrender.com/](https://bytehire-1.onrender.com/)
-- 
+
 - **Source Code:** [https://github.com/priince-69/Smart-Interview-Platform](https://github.com/priince-69/Smart-Interview-Platform)
-- 
+
 - **Demo Account (Optional):** *Add a test email & password here so recruiters can test a mock interview in one click without registering.*
 
 ---
