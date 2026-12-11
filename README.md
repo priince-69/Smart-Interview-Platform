@@ -39,12 +39,17 @@ ByteHire is a full-stack smart interview platform designed to help candidates pr
 | Layer | Technologies |
 
 | :--- | :--- |
-| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3 / Tailwind CSS |
-| **Backend** | Node.js, Express.js, RESTful APIs |
-| **Database** | MongoDB, Mongoose |
-| **AI Integration** | LLM API Integration (Prompt Engineering & Structured Response Evaluation) |
-| **Authentication & Security** | JWT (JSON Web Tokens), bcrypt, CORS, Environment-based Configuration |
-| **Deployment** | Render |
+| **Frontend** | React, JavaScript (ES6+), HTML5, CSS3 / Tailwind CSS 
+
+| **Backend** | Node.js, Express.js, RESTful APIs 
+
+| **Database** | MongoDB, Mongoose 
+
+| **AI Integration** | LLM API Integration (Prompt Engineering & Structured Response Evaluation) 
+
+| **Authentication & Security** | JWT (JSON Web Tokens), bcrypt, CORS, Environment-based Configuration 
+
+| **Deployment** | Render 
 
 ---
 
